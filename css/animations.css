@@ -1,0 +1,216 @@
+/* ========================================
+   Animations & Transitions
+   ======================================== */
+
+/* Particle floating */
+@keyframes particleFloat {
+    0%, 100% {
+        transform: translateY(0) translateX(0) scale(1);
+        opacity: 0.3;
+    }
+    25% {
+        transform: translateY(-30px) translateX(15px) scale(1.1);
+        opacity: 0.6;
+    }
+    50% {
+        transform: translateY(-15px) translateX(-10px) scale(0.9);
+        opacity: 0.4;
+    }
+    75% {
+        transform: translateY(-40px) translateX(20px) scale(1.05);
+        opacity: 0.5;
+    }
+}
+
+/* Gradient shift for hero title */
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Scroll indicator bounce */
+@keyframes scrollBounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(10px); }
+}
+
+/* Card fade in */
+@keyframes cardFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Skeleton loading */
+@keyframes skeletonLoading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* Scroll-driven animation classes */
+[data-animation] {
+    opacity: 0;
+    transition: all 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Fade up */
+[data-animation="fade-up"] {
+    transform: translateY(40px);
+}
+[data-animation="fade-up"].animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Fade down */
+[data-animation="fade-down"] {
+    transform: translateY(-40px);
+}
+[data-animation="fade-down"].animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Fade left */
+[data-animation="fade-left"] {
+    transform: translateX(-40px);
+}
+[data-animation="fade-left"].animated {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Fade right */
+[data-animation="fade-right"] {
+    transform: translateX(40px);
+}
+[data-animation="fade-right"].animated {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Scale up */
+[data-animation="scale-up"] {
+    transform: scale(0.85);
+}
+[data-animation="scale-up"].animated {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Rotate in */
+[data-animation="rotate-in"] {
+    transform: rotate(-5deg) scale(0.9);
+}
+[data-animation="rotate-in"].animated {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+}
+
+/* Pulse glow effect for accent elements */
+@keyframes pulseGlow {
+    0%, 100% {
+        box-shadow: 0 0 10px var(--accent-glow);
+    }
+    50% {
+        box-shadow: 0 0 25px var(--accent-glow), 0 0 50px var(--accent-glow);
+    }
+}
+
+/* Typing cursor blink */
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+/* Number count-up animation helper */
+.stat-number {
+    transition: all 0.3s ease;
+}
+
+/* Smooth section transitions */
+section {
+    transition: opacity 0.3s ease;
+}
+
+/* Timeline dot pulse */
+.timeline-dot {
+    animation: pulseGlow 3s ease-in-out infinite;
+}
+
+/* Modal backdrop animation */
+.modal-overlay {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+/* Hover scale for interactive elements */
+.about-card:hover .about-icon,
+.contact-card:hover .contact-icon {
+    transform: scale(1.15);
+    transition: transform 0.3s ease;
+}
+
+/* Navbar scroll transition */
+#navbar {
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Filter tag transition */
+.filter-tag {
+    transition: all 0.3s ease;
+}
+.filter-tag:active {
+    transform: scale(0.95);
+}
+
+/* Button press effect */
+.btn:active {
+    transform: scale(0.97) !important;
+}
+
+/* Card entrance stagger (applied via JS) */
+.project-card:nth-child(1) { animation-delay: 0.05s; }
+.project-card:nth-child(2) { animation-delay: 0.1s; }
+.project-card:nth-child(3) { animation-delay: 0.15s; }
+.project-card:nth-child(4) { animation-delay: 0.2s; }
+.project-card:nth-child(5) { animation-delay: 0.25s; }
+.project-card:nth-child(6) { animation-delay: 0.3s; }
+.project-card:nth-child(7) { animation-delay: 0.35s; }
+.project-card:nth-child(8) { animation-delay: 0.4s; }
+
+/* Hero content entrance */
+.hero-content {
+    animation: heroEntrance 1s ease-out forwards;
+}
+@keyframes heroEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Shimmer effect for project card images */
+.project-card-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+    transition: left 0.6s ease;
+}
+.project-card:hover .project-card-image::before {
+    left: 150%;
+}

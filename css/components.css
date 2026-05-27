@@ -1,0 +1,91 @@
+/* ========================================
+   Additional Component Styles
+   ======================================== */
+
+/* Hidden utility */
+.hidden {
+    display: none !important;
+}
+
+/* No results message */
+.no-results {
+    text-align: center;
+    padding: 60px 24px;
+    color: var(--text-muted);
+    font-size: 1rem;
+    grid-column: 1 / -1;
+}
+.no-results-icon {
+    font-size: 3rem;
+    margin-bottom: 16px;
+    opacity: 0.5;
+}
+
+/* Project card animation when filtering */
+.project-card {
+    animation: cardFadeIn 0.4s ease forwards;
+}
+
+/* Member card tilt transition is on .member-card-tilt (see base.css) */
+
+/* Search highlight */
+.search-highlight {
+    background: rgba(99, 102, 241, 0.3);
+    border-radius: 2px;
+    padding: 0 2px;
+}
+
+/* Loading skeleton */
+.skeleton {
+    background: linear-gradient(90deg,
+        var(--bg-card) 25%,
+        var(--bg-card-hover) 50%,
+        var(--bg-card) 75%);
+    background-size: 200% 100%;
+    animation: skeletonLoading 1.5s infinite;
+    border-radius: 8px;
+}
+
+/* Gradient border effect on hover for cards */
+.gradient-border {
+    position: relative;
+}
+.gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    background: var(--accent-gradient);
+    opacity: 0;
+    z-index: -1;
+    transition: opacity 0.3s ease;
+}
+.gradient-border:hover::before {
+    opacity: 1;
+}
+
+/* Badge for project status */
+.project-status {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    z-index: 1;
+}
+.project-status.active {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10b981;
+}
+.project-status.completed {
+    background: rgba(59, 130, 246, 0.2);
+    color: #3b82f6;
+}
+.project-status.planning {
+    background: rgba(245, 158, 11, 0.2);
+    color: #f59e0b;
+}
