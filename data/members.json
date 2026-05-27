@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "张明",
+    "role": "社长",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Zhang",
+    "bio": "计算机科学大四学生，热爱 AI 与开源社区，曾获 ACM 区域赛银牌。",
+    "skills": ["Python", "Machine Learning", "系统设计", "团队管理"],
+    "contributions": ["主导 CampusAI 项目", "组织 10+ 场技术分享", "建立社团 GitHub 组织"],
+    "github": "https://github.com/zhangming",
+    "email": "zhangming@university.edu"
+  },
+  {
+    "id": 2,
+    "name": "李华",
+    "role": "副社长",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=LiHua",
+    "bio": "软件工程专业，全栈开发爱好者，擅长 CV 与深度学习方向。",
+    "skills": ["PyTorch", "计算机视觉", "C++", "Docker"],
+    "contributions": ["开发 VisionLab 核心算法", "指导新成员入门 AI", "维护社团技术博客"],
+    "github": "https://github.com/lihua",
+    "email": "lihua@university.edu"
+  },
+  {
+    "id": 3,
+    "name": "王芳",
+    "role": "技术部长",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=WangFang",
+    "bio": "数据科学方向，擅长数据分析与可视化，热爱开源贡献。",
+    "skills": ["数据分析", "Pandas", "D3.js", "R 语言"],
+    "contributions": ["构建学情分析管线", "开源数据集维护", "撰写技术文档 20+"],
+    "github": "https://github.com/wangfang",
+    "email": "wangfang@university.edu"
+  },
+  {
+    "id": 4,
+    "name": "赵强",
+    "role": "前端负责人",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ZhaoQiang",
+    "bio": "前端开发极客，熟悉 React/Vue 生态，对性能优化有深入研究。",
+    "skills": ["React", "Vue.js", "TypeScript", "WebGL"],
+    "contributions": ["搭建 UniPortal 前端架构", "开发组件库 UniUI", "优化首屏加载 60%"],
+    "github": "https://github.com/zhaoqiang",
+    "email": "zhaoqiang@university.edu"
+  },
+  {
+    "id": 5,
+    "name": "陈伟",
+    "role": "游戏开发组长",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ChenWei",
+    "bio": "游戏开发狂热者，Unity 官方学生大使，独立游戏作品 3 部。",
+    "skills": ["Unity", "C#", "3D 建模", "游戏设计"],
+    "contributions": ["主导 PixelQuest 开发", "组织 Game Jam 活动", "建立游戏开发教程系列"],
+    "github": "https://github.com/chenwei",
+    "email": "chenwei@university.edu"
+  },
+  {
+    "id": 6,
+    "name": "吴敏",
+    "role": "数据分析组长",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=WuMin",
+    "bio": "统计学背景，擅长数据挖掘与机器学习，Kaggle Master。",
+    "skills": ["机器学习", "统计分析", "Spark SQL", "可视化"],
+    "contributions": ["StudentInsight 核心算法设计", "举办数据科学工作坊", "指导成员参加数据竞赛"],
+    "github": "https://github.com/wumin",
+    "email": "wumin@university.edu"
+  },
+  {
+    "id": 7,
+    "name": "刘洋",
+    "role": "游戏开发成员",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=LiuYang",
+    "bio": "数字媒体专业，擅长 2D 美术与音效设计，独立音乐人。",
+    "skills": ["像素画", "音效设计", "Godot", "FL Studio"],
+    "contributions": ["PixelQuest 视觉与音效设计", "负责社团宣传物料", "设计社团 Logo"],
+    "github": "https://github.com/liuyang",
+    "email": "liuyang@university.edu"
+  },
+  {
+    "id": 8,
+    "name": "周杰",
+    "role": "后端负责人",
+    "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ZhouJie",
+    "bio": "云原生爱好者，Kubernetes 实践者，热衷系统架构设计。",
+    "skills": ["Go", "Kubernetes", "Redis", "系统设计"],
+    "contributions": ["搭建社团 DevOps 流程", "CodeArena 后端架构", "服务器运维与监控"],
+    "github": "https://github.com/zhoujie",
+    "email": "zhoujie@university.edu"
+  }
+]

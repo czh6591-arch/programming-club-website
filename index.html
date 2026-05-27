@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeHub - 计算机编程技术社团</title>
+  <meta name="description" content="CodeHub - 大学计算机编程技术社团，汇聚热爱技术的同学，一起探索 AI、Web、游戏开发与数据科学。">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- ========== 导航栏 ========== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">&lt;CodeHub /&gt;</a>
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">首页</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#projects">项目展示</a></li>
+        <li><a href="#members">成员风采</a></li>
+        <li><a href="#timeline">活动时间轴</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="search-toggle" aria-label="搜索">🔍</button>
+        <button class="theme-toggle" aria-label="切换主题">☀️</button>
+        <button class="mobile-menu-btn" aria-label="菜单">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== 搜索浮层 ========== -->
+  <div class="search-overlay">
+    <div class="search-container">
+      <div class="search-input-wrapper">
+        <span class="search-icon">🔍</span>
+        <input type="text" class="search-input" placeholder="搜索项目或成员...">
+      </div>
+      <div class="search-results">
+        <div class="search-empty">输入关键词搜索项目或成员</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== 项目详情弹窗 ========== -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <img src="" alt="项目图片">
+        <button class="modal-close" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <h2></h2>
+        <div class="modal-tags"></div>
+        <p class="modal-desc"></p>
+        <h4 style="color:var(--text-muted); font-size:0.85rem; margin-bottom:10px;">技术栈</h4>
+        <div class="modal-tech-stack"></div>
+        <div class="modal-team">
+          <h4>团队成员</h4>
+          <div class="modal-team-members"></div>
+        </div>
+        <a class="modal-link" href="#" target="_blank">在 GitHub 上查看 ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== Hero 首屏 ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+      <div class="gradient-orb orb-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        <span>2025 春季招新进行中</span>
+      </div>
+      <h1>
+        用代码定义<br>
+        <span class="gradient-text">无限可能</span>
+      </h1>
+      <p>
+        CodeHub 是一个由热爱技术的大学生组成的编程社团。
+        我们一起探索 AI、Web 开发、游戏设计与数据科学的边界。
+      </p>
+      <div class="hero-buttons">
+        <a href="#about" class="btn btn-primary">了解我们 →</a>
+        <a href="#projects" class="btn btn-secondary">查看项目</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-number" data-target="120" data-suffix="+">0</div>
+          <div class="stat-label">社团成员</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="35" data-suffix="">0</div>
+          <div class="stat-label">完成项目</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="50" data-suffix="+">0</div>
+          <div class="stat-label">技术活动</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="12" data-suffix="">0</div>
+          <div class="stat-label">获奖次数</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 社团介绍 ========== -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">关于我们</h2>
+      <p class="section-subtitle reveal">
+        成立于 2019 年，CodeHub 致力于打造校园最具活力的技术社区
+      </p>
+      <div class="about-grid">
+        <div class="about-card reveal-left" style="transition-delay: 0.1s;">
+          <div class="card-icon">💡</div>
+          <h3>技术探索</h3>
+          <p>涵盖 AI、Web 全栈、游戏开发、数据科学四大方向。定期举办技术分享与 Workshop，让每位成员都能找到热爱的领域。</p>
+        </div>
+        <div class="about-card reveal" style="transition-delay: 0.2s;">
+          <div class="card-icon">🤝</div>
+          <h3>项目协作</h3>
+          <p>鼓励跨方向组队，从 idea 到上线全程支持。社团提供服务器资源、技术指导与项目孵化资金，助力创意落地。</p>
+        </div>
+        <div class="about-card reveal-right" style="transition-delay: 0.3s;">
+          <div class="card-icon">🏆</div>
+          <h3>竞赛成长</h3>
+          <p>组织参加 ACM、Kaggle、Game Jam 等顶级赛事。社团成员累计获得省级以上奖项 12 次，培养了一批优秀技术人才。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 项目展示 ========== -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">项目展示</h2>
+      <p class="section-subtitle reveal">
+        成员们从零到一打造的优质项目，每一行代码都承载着创意与热情
+      </p>
+      <div class="projects-filters reveal">
+        <div class="filter-tags">
+          <button class="filter-tag active" data-filter="all">全部</button>
+          <button class="filter-tag" data-filter="AI">AI</button>
+          <button class="filter-tag" data-filter="Web">Web</button>
+          <button class="filter-tag" data-filter="Game">Game</button>
+          <button class="filter-tag" data-filter="Data">Data</button>
+        </div>
+        <select class="sort-select" aria-label="排序">
+          <option value="newest">最新发布</option>
+          <option value="popular">最高热度</option>
+        </select>
+      </div>
+      <div class="projects-grid" id="projects-grid">
+        <!-- JS 动态渲染 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 成员展示 ========== -->
+  <section class="members" id="members">
+    <div class="container">
+      <h2 class="section-title reveal">成员风采</h2>
+      <p class="section-subtitle reveal">
+        点击卡片翻转查看成员的技能和贡献，hover 体验 3D 互动效果
+      </p>
+      <div class="members-grid" id="members-grid">
+        <!-- JS 动态渲染 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 活动时间轴 ========== -->
+  <section class="timeline" id="timeline">
+    <div class="container">
+      <h2 class="section-title reveal">活动时间轴</h2>
+      <p class="section-subtitle reveal">
+        记录社团的每一个精彩瞬间，从 Hackathon 到技术分享
+      </p>
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
+        <div class="timeline-line-progress"></div>
+        <div id="timeline-items">
+          <!-- JS 动态渲染 -->
+        </div>
+      </div>
+      <button class="timeline-toggle" style="margin-top: 40px;">查看更多历史活动 ▼</button>
+    </div>
+  </section>
+
+  <!-- ========== 联系我们 ========== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">联系我们</h2>
+      <p class="section-subtitle reveal">
+        无论是加入社团、技术合作还是活动咨询，欢迎随时联系
+      </p>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3>期待与你相遇</h3>
+          <p>
+            无论你是编程小白还是技术大佬，CodeHub 都欢迎你的加入。
+            我们相信，每一个热爱技术的人都值得一个展示自我的舞台。
+          </p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="contact-detail-icon">📍</div>
+              <div class="contact-detail-text">
+                <h4>地址</h4>
+                <p>教学楼 A 栋 302 创客空间</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">📧</div>
+              <div class="contact-detail-text">
+                <h4>邮箱</h4>
+                <p>codehub@university.edu</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">💬</div>
+              <div class="contact-detail-text">
+                <h4>微信群</h4>
+                <p>扫码关注"CodeHub编程社"</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">🐙</div>
+              <div class="contact-detail-text">
+                <h4>GitHub</h4>
+                <p>github.com/codehub-university</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal-right" id="contact-form">
+          <div class="form-group">
+            <label for="name">姓名</label>
+            <input type="text" id="name" placeholder="你的名字" required>
+          </div>
+          <div class="form-group">
+            <label for="email">邮箱</label>
+            <input type="email" id="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">留言</label>
+            <textarea id="message" placeholder="想对我们说的话..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">发送消息</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 CodeHub 编程技术社团. 用代码连接世界.</p>
+    </div>
+  </footer>
+
+  <!-- JS 入口 -->
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
