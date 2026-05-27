@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "date": "2025-05-20",
+    "title": "年度编程马拉松",
+    "description": "48 小时极限编程挑战，主题：用技术改善校园生活。欢迎全校编程爱好者参与！",
+    "type": "competition",
+    "status": "upcoming"
+  },
+  {
+    "id": 2,
+    "date": "2025-05-10",
+    "title": "AI 前沿技术分享会",
+    "description": "邀请计算机学院教授分享大语言模型最新研究进展与应用场景。",
+    "type": "lecture",
+    "status": "upcoming"
+  },
+  {
+    "id": 3,
+    "date": "2025-04-15",
+    "title": "春季 Game Jam",
+    "description": "48 小时游戏开发挑战，本届主题：「时间倒流」。共有 15 支队伍参赛，最终 3 部作品获得优秀作品奖。",
+    "type": "competition",
+    "status": "completed"
+  },
+  {
+    "id": 4,
+    "date": "2025-03-22",
+    "title": "开源贡献日",
+    "description": "社团成员共同为开源项目提交 PR，当天共合并 30+ 个贡献，涉及 8 个开源项目。",
+    "type": "activity",
+    "status": "completed"
+  },
+  {
+    "id": 5,
+    "date": "2025-03-08",
+    "title": "Web 全栈开发工作坊",
+    "description": "为期两天的全栈开发强化训练，从前端 React 到后端 Node.js，手把手搭建完整项目。",
+    "type": "workshop",
+    "status": "completed"
+  },
+  {
+    "id": 6,
+    "date": "2025-02-20",
+    "title": "新学期招新宣讲",
+    "description": "社团新学期招新，吸引 120+ 名新成员加入。涵盖计算机、软件、数据科学等多个专业。",
+    "type": "activity",
+    "status": "completed"
+  },
+  {
+    "id": 7,
+    "date": "2024-12-15",
+    "title": "年度总结与颁奖",
+    "description": "回顾社团一年成果，评选优秀项目、优秀成员。现场展示 10 个优秀项目，颁发 5 项大奖。",
+    "type": "activity",
+    "status": "completed"
+  },
+  {
+    "id": 8,
+    "date": "2024-11-20",
+    "title": "校际编程邀请赛",
+    "description": "联合 5 所高校举办的编程竞赛，我校派出的 3 支队伍分别获得一等奖、二等奖和最佳创意奖。",
+    "type": "competition",
+    "status": "completed"
+  }
+]
