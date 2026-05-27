@@ -1,0 +1,102 @@
+/* ============================================
+   KEYFRAMES
+   ============================================ */
+@keyframes float {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(-8px); }
+}
+
+@keyframes scroll-wheel {
+  0% { opacity: 1; transform: translateX(-50%) translateY(0); }
+  100% { opacity: 0; transform: translateX(-50%) translateY(12px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.4); }
+  50% { box-shadow: 0 0 0 10px rgba(99, 102, 241, 0); }
+}
+
+/* ============================================
+   SCROLL-DRIVEN ANIMATIONS
+   JS adds .aos-init to hide, .aos-done to reveal.
+   If JS never runs, elements stay visible (no opacity:0 default).
+   ============================================ */
+.animate-on-scroll.aos-init {
+  opacity: 0;
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.animate-on-scroll.aos-init[data-animation="fade-up"] {
+  transform: translateY(40px);
+}
+.animate-on-scroll.aos-init[data-animation="fade-down"] {
+  transform: translateY(-40px);
+}
+.animate-on-scroll.aos-init[data-animation="fade-left"] {
+  transform: translateX(40px);
+}
+.animate-on-scroll.aos-init[data-animation="fade-right"] {
+  transform: translateX(-40px);
+}
+.animate-on-scroll.aos-init[data-animation="scale-in"] {
+  transform: scale(0.9);
+}
+.animate-on-scroll.aos-init[data-animation="slide-up"] {
+  transform: translateY(60px);
+}
+
+.animate-on-scroll.aos-done {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* ============================================
+   PROJECT CARD STAGGER (JS-driven)
+   ============================================ */
+.project-card.aos-init {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.45s ease-out, transform 0.45s ease-out;
+}
+.project-card.aos-done {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* ============================================
+   MEMBER 3D TILT (base transition)
+   ============================================ */
+.member-card-wrapper {
+  transition: transform var(--transition-fast);
+}
+
+/* ============================================
+   LOADING SKELETON
+   ============================================ */
+.skeleton {
+  background: linear-gradient(90deg, var(--bg-elevated) 25%, var(--bg-card-hover) 50%, var(--bg-elevated) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: var(--radius-md);
+}
+
+/* ============================================
+   THEME TRANSITION
+   ============================================ */
+.theme-transitioning * {
+  transition: background 0.4s ease-in-out, color 0.4s ease-in-out, border-color 0.4s ease-in-out, box-shadow 0.4s ease-in-out !important;
+}
+
+/* ============================================
+   COUNTER ANIMATION (hero stats)
+   ============================================ */
+.stat-number {
+  display: inline-block;
+  min-width: 2ch;
+  text-align: right;
+}
